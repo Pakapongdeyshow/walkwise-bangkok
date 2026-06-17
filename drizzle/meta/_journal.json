@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1781417935756,
+      "tag": "0000_sharp_tarantula",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1781418224041,
+      "tag": "0001_swift_sugar_man",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1781420930228,
+      "tag": "0002_lush_blacklash",
+      "breakpoints": true
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+    <meta name="description" content="WalkWise Bangkok - แพลตฟอร์มรายงานปัญหาเมืองอัจฉริยะ ร่วมสร้างกรุงเทพฯ ที่ดีกว่า" />
+    <title>WalkWise Bangkok - Smart City Reporting Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+Thai:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module">
+      window.__ANALYTICS_CONFIG__ = {
+        endpoint: import.meta.env.VITE_ANALYTICS_ENDPOINT || "",
+        websiteId: import.meta.env.VITE_ANALYTICS_WEBSITE_ID || "",
+      };
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      const analyticsConfig = window.__ANALYTICS_CONFIG__ || {};
+      const analyticsEndpoint = analyticsConfig.endpoint || "";
+      const analyticsWebsiteId = analyticsConfig.websiteId || "";
+      if (analyticsEndpoint && analyticsWebsiteId) {
+        const script = document.createElement("script");
+        script.defer = true;
+        script.src = `${analyticsEndpoint}/umami`;
+        script.setAttribute("data-website-id", analyticsWebsiteId);
+        document.head.appendChild(script);
+      }
+    </script>
+  </body>
+</html>
